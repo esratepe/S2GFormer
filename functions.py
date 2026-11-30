@@ -437,8 +437,8 @@ def normalize(data):
 ################get data######################################################################################################################
 def load_dataset(Dataset):
     if Dataset == 'Indian':
-        mat_data = sio.loadmat('/home/tsing/data/datasets/Indian_pines_corrected.mat')
-        mat_gt = sio.loadmat('/home/tsing/data/datasets/Indian_pines_gt.mat')
+        mat_data = sio.loadmat('data/Indian_pines_corrected.mat')
+        mat_gt = sio.loadmat('data/Indian_pines_gt.mat')
         data_hsi = mat_data['indian_pines_corrected']
         gt_hsi = mat_gt['indian_pines_gt']
         TOTAL_SIZE = 10249
@@ -446,8 +446,8 @@ def load_dataset(Dataset):
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
 
     if Dataset == 'PaviaU':
-        uPavia = sio.loadmat('/home/tsing/data/datasets/PaviaU.mat')
-        gt_uPavia = sio.loadmat('/home/tsing/data/datasets/PaviaU_gt.mat')
+        uPavia = sio.loadmat('data/PaviaU.mat')
+        gt_uPavia = sio.loadmat('data/PaviaU_gt.mat')
         data_hsi = uPavia['paviaU']
         gt_hsi = gt_uPavia['paviaU_gt']
         TOTAL_SIZE = 42776
@@ -455,8 +455,8 @@ def load_dataset(Dataset):
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
 
     if Dataset == 'Pavia':
-        uPavia = sio.loadmat('/home/tsing/data/datasets/Pavia.mat')
-        gt_uPavia = sio.loadmat('/home/tsing/data/datasets/Pavia_gt.mat')
+        uPavia = sio.loadmat('data/Pavia.mat')
+        gt_uPavia = sio.loadmat('data/Pavia_gt.mat')
         data_hsi = uPavia['pavia']
         gt_hsi = gt_uPavia['pavia_gt']
         TOTAL_SIZE = 148152
@@ -464,8 +464,8 @@ def load_dataset(Dataset):
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
 
     if Dataset == 'Salinas':
-        SV = sio.loadmat('/home/tsing/data/datasets/Salinas_corrected.mat')
-        gt_SV = sio.loadmat('/home/tsing/data/datasets/Salinas_gt.mat')
+        SV = sio.loadmat('data/Salinas_corrected.mat')
+        gt_SV = sio.loadmat('data/Salinas_gt.mat')
         data_hsi = SV['salinas_corrected']
         gt_hsi = gt_SV['salinas_gt']
         TOTAL_SIZE = 54129
@@ -473,8 +473,8 @@ def load_dataset(Dataset):
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
 
     if Dataset == 'KSC':
-        KSC = sio.loadmat('/home/tsing/data/datasets/KSC.mat')
-        gt_KSC = sio.loadmat('/home/tsing/data/datasets/KSC_gt.mat')
+        KSC = sio.loadmat('data/KSC.mat')
+        gt_KSC = sio.loadmat('data/KSC_gt.mat')
         data_hsi = KSC['KSC']
         gt_hsi = gt_KSC['KSC_gt']
         TOTAL_SIZE = 5211
@@ -482,24 +482,24 @@ def load_dataset(Dataset):
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
 
     if Dataset == 'Botswana':
-        BS = sio.loadmat('/home/tsing/data/datasets/Botswana.mat')
-        gt_BS = sio.loadmat('/home/tsing/data/datasets/Botswana_gt.mat')
+        BS = sio.loadmat('data/Botswana.mat')
+        gt_BS = sio.loadmat('data/Botswana_gt.mat')
         data_hsi = BS['Botswana']
         gt_hsi = gt_BS['Botswana_gt']
         TOTAL_SIZE = 3248
         VALIDATION_SPLIT = 0.99
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
     if Dataset == 'Botswana':
-        BS = sio.loadmat('/home/tsing/data/datasets/Botswana.mat')
-        gt_BS = sio.loadmat('/home/tsing/data/datasets/Botswana_gt.mat')
+        BS = sio.loadmat('data/Botswana.mat')
+        gt_BS = sio.loadmat('data/Botswana_gt.mat')
         data_hsi = BS['Botswana']
         gt_hsi = gt_BS['Botswana_gt']
         TOTAL_SIZE = 3248
         VALIDATION_SPLIT = 0.99
         TRAIN_SIZE = math.ceil(TOTAL_SIZE * VALIDATION_SPLIT)
     if Dataset == 'Houston':
-        BS = sio.loadmat('/home/tsing/data/datasets/Houston.mat')
-        gt_BS = sio.loadmat('/home/tsing/data/datasets/Houston_gt.mat')
+        BS = sio.loadmat('data/Houston.mat')
+        gt_BS = sio.loadmat('data/Houston_gt.mat')
         data_hsi = BS['Houston']
         gt_hsi = gt_BS['Houston_gt']
         TOTAL_SIZE = 664845

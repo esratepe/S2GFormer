@@ -97,7 +97,7 @@ for run in range(args.num_run):
         emb_dropout=0.1,
         mode=args.mode
     )
-    tr_net = tr_net
+    tr_net = tr_net.to(device)
     # optimizer
     optimizer = torch.optim.Adam(tr_net.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay)
     scheduler = torch.optim.lr_scheduler.StepLR(optimizer, step_size=args.epoches // 10, gamma=args.gamma)
